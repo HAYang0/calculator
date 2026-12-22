@@ -1,0 +1,17 @@
+# VS Code
+.vscode/
+*.code-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# OS / 임시 파일
+.DS_Store
+Thumbs.db
